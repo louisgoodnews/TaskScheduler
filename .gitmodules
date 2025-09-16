@@ -1,6 +1,4 @@
 [submodule "thirdparty/Logger"]
 	path = thirdparty/Logger
 	url = https://github.com/louisgoodnews/Logger.git
-[submodule "thirdparty/DateUtil"]
-	path = thirdparty/DateUtil
-	url = https://github.com/louisgoodnews/DateUtil.git
+
